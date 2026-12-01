@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-01T13:20:05.192886+00:00",
+ "generated": "2026-12-01T13:40:05.306164+00:00",
  "summary": {
-  "bot_txns_per_day": 25190,
+  "bot_txns_per_day": 25714,
   "bot_window": "100 txns sampled",
   "bot_offers_out": 1060,
   "bot_holdings": 1,
   "seller_usdc_balance": 0.0,
-  "treasury_usdc_balance": 6296.193789,
+  "treasury_usdc_balance": 4395.943789,
   "seller_txns_per_day": 17,
   "seller_listing_updates": 0,
-  "total_acquisitions": 102,
+  "total_acquisitions": 103,
   "total_sales": 81,
   "total_acq_usdc": 0,
   "total_sale_usdc": 5496.82
@@ -33949,9 +33949,25 @@
    "treasury_usdc": 6296.19,
    "bot_sol": 50.9638,
    "seller_sol": 0.0301
+  },
+  {
+   "ts": "2026-12-01T13:40:05.306164+00:00",
+   "seller_usdc": 0.0,
+   "treasury_usdc": 4395.94,
+   "bot_sol": 50.2588,
+   "seller_sol": 0.0301
   }
  ],
  "acquisitions": [
+  {
+   "time": "12-01 13:39",
+   "usdc_paid": 0,
+   "tx": "4aYQxJz3dpkSd6yjPqrmbXmboDvdMWnbTeqpyr2asWfBRL2hpoLX9F3rzBs736bdsgx78Va54QWBgR3PTA1Ksbce",
+   "card": "Collector Crypt",
+   "image": "https://arweave.net/jsSk1Tuu5gugBcaEc10npIy8g4Le6YEOslTBDHw4EBI",
+   "cc_id": "",
+   "insured": ""
+  },
   {
    "time": "11-25 11:19",
    "usdc_paid": 0,
@@ -35684,13 +35700,13 @@
   }
  ],
  "profile": {
-  "bot_instruction_mix": "MakeOffer:38, SetOfferExpiry:38, UpdateOffer:33, CancelOffer:9",
+  "bot_instruction_mix": "UpdateOffer:41, MakeOffer:38, SetOfferExpiry:38, CancelOffer:5",
   "seller_instruction_mix": "Transfer:13, CancelCoreListing:3, RemovePlugin:3, CancelPnftListing:2",
-  "bot_sol_balance": 50.963779365,
+  "bot_sol_balance": 50.258817205,
   "seller_sol_balance": 0.030147485,
   "bot_usdc_balance": 0.009622,
   "seller_usdc_balance": 0.0,
-  "treasury_usdc_balance": 6296.193789,
+  "treasury_usdc_balance": 4395.943789,
   "bot_token_accounts": 1060,
   "seller_token_accounts": 234
  }
