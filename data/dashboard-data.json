@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-04T14:20:29.394094+00:00",
+ "generated": "2026-12-04T14:40:29.496612+00:00",
  "summary": {
-  "bot_txns_per_day": 23867,
-  "bot_window": "100 txns sampled",
+  "bot_txns_per_day": 26400,
+  "bot_window": "99 txns sampled",
   "bot_offers_out": 1061,
   "bot_holdings": 1,
   "seller_usdc_balance": 0.0,
-  "treasury_usdc_balance": 5688.047247,
+  "treasury_usdc_balance": 5684.227247,
   "seller_txns_per_day": 17,
   "seller_listing_updates": 0,
   "total_acquisitions": 103,
@@ -35482,6 +35482,13 @@
    "treasury_usdc": 5688.05,
    "bot_sol": 15.8981,
    "seller_sol": 0.0301
+  },
+  {
+   "ts": "2026-12-04T14:40:29.496612+00:00",
+   "seller_usdc": 0.0,
+   "treasury_usdc": 5684.23,
+   "bot_sol": 16.1664,
+   "seller_sol": 0.0301
   }
  ],
  "acquisitions": [
@@ -37226,13 +37233,13 @@
   }
  ],
  "profile": {
-  "bot_instruction_mix": "CancelOffer:55, MakeOffer:32, SetOfferExpiry:32, UpdateOffer:11",
+  "bot_instruction_mix": "UpdateOffer:78, CancelOffer:26, MakeOffer:12, SetOfferExpiry:12",
   "seller_instruction_mix": "Transfer:13, CancelCoreListing:3, RemovePlugin:3, CancelPnftListing:2",
-  "bot_sol_balance": 15.898073306,
+  "bot_sol_balance": 16.166371354,
   "seller_sol_balance": 0.030147485,
   "bot_usdc_balance": 0.002375,
   "seller_usdc_balance": 0.0,
-  "treasury_usdc_balance": 5688.047247,
+  "treasury_usdc_balance": 5684.227247,
   "bot_token_accounts": 1061,
   "seller_token_accounts": 234
  }
