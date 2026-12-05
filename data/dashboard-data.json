@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-05T02:20:33.438137+00:00",
+ "generated": "2026-12-05T02:40:33.549025+00:00",
  "summary": {
-  "bot_txns_per_day": 19200,
+  "bot_txns_per_day": 21229,
   "bot_window": "100 txns sampled",
   "bot_offers_out": 1061,
   "bot_holdings": 1,
@@ -35734,6 +35734,13 @@
    "treasury_usdc": 5984.47,
    "bot_sol": 7.8279,
    "seller_sol": 0.0301
+  },
+  {
+   "ts": "2026-12-05T02:40:33.549025+00:00",
+   "seller_usdc": 0.0,
+   "treasury_usdc": 5984.47,
+   "bot_sol": 8.178,
+   "seller_sol": 0.0301
   }
  ],
  "acquisitions": [
@@ -37487,9 +37494,9 @@
   }
  ],
  "profile": {
-  "bot_instruction_mix": "UpdateOffer:81, CancelOffer:35, MakeOffer:7, SetOfferExpiry:7",
+  "bot_instruction_mix": "UpdateOffer:85, CancelOffer:30, MakeOffer:10, SetOfferExpiry:10",
   "seller_instruction_mix": "Transfer:13, CancelCoreListing:3, RemovePlugin:3, CancelPnftListing:2",
-  "bot_sol_balance": 7.82793197,
+  "bot_sol_balance": 8.17797805,
   "seller_sol_balance": 0.030147485,
   "bot_usdc_balance": 0.004575,
   "seller_usdc_balance": 0.0,
