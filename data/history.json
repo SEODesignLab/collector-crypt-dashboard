@@ -944,6 +944,15 @@
    "image": "https://arweave.net/jsSk1Tuu5gugBcaEc10npIy8g4Le6YEOslTBDHw4EBI",
    "cc_id": "",
    "insured": ""
+  },
+  {
+   "time": "12-06 11:59",
+   "usdc_paid": 0,
+   "tx": "3yKoW7GGQrVFYDG4GeBy5XinbiLrLqfZcJwJdu73oYMS5YWAhr3Y6LFYY8MTFd8yQgQ7yEzYTg8AaSEVCdB5M8q5",
+   "card": "Collector Crypt",
+   "image": "https://arweave.net/jsSk1Tuu5gugBcaEc10npIy8g4Le6YEOslTBDHw4EBI",
+   "cc_id": "",
+   "insured": ""
   }
  ],
  "sales": [
@@ -38096,6 +38105,13 @@
    "seller_usdc": 0.0,
    "treasury_usdc": 6754.93,
    "bot_sol": 6.1136,
+   "seller_sol": 0.0275
+  },
+  {
+   "ts": "2026-12-06T12:00:45.020320+00:00",
+   "seller_usdc": 0.0,
+   "treasury_usdc": 6578.46,
+   "bot_sol": 6.098,
    "seller_sol": 0.0275
   }
  ],
