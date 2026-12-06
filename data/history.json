@@ -38090,6 +38090,13 @@
    "treasury_usdc": 3615.92,
    "bot_sol": 6.26,
    "seller_sol": 0.0275
+  },
+  {
+   "ts": "2026-12-06T11:40:44.907346+00:00",
+   "seller_usdc": 0.0,
+   "treasury_usdc": 6754.93,
+   "bot_sol": 6.1136,
+   "seller_sol": 0.0275
   }
  ],
  "sweeps": [
