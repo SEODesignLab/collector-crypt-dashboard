@@ -38069,6 +38069,13 @@
    "treasury_usdc": 6988.8,
    "bot_sol": 5.5632,
    "seller_sol": 0.0275
+  },
+  {
+   "ts": "2026-12-06T10:40:44.563259+00:00",
+   "seller_usdc": 0.0,
+   "treasury_usdc": 6988.8,
+   "bot_sol": 6.4334,
+   "seller_sol": 0.0275
   }
  ],
  "sweeps": [
